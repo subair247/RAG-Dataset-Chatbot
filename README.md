@@ -151,6 +151,8 @@ HF_TOKEN=your_huggingface_token_optional
 OLLAMA_BASE_URL=http://localhost:11434
 ```
 
+> **Note:** **Groq** is configured as the active cloud LLM provider on the live deployment. **Ollama** (local) and **Hugging Face** (requires active Inference credits) can be used when configured in `.env`.
+
 ---
 
 ## Steps to Run the Application
