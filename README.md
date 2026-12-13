@@ -124,7 +124,7 @@ rag-dataset-chatbot/
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone (https://github.com/subair247/RAG-Dataset-Chatbot.git)
    cd rag-dataset-chatbot
    ```
 
