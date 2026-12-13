@@ -1,0 +1,8 @@
+pandas
+sentence-transformers
+faiss-cpu
+groq
+huggingface-hub
+requests
+streamlit
+python-dotenv
